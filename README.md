@@ -1,5 +1,7 @@
 # Campus Cafe Menu
 
+`Live URL: "https://campus-cafe-menu-three.vercel.app/"`
+
 A Next.js + TypeScript menu app for a campus cafe.
 
 ## Run it
